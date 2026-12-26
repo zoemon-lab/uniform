@@ -1,0 +1,27 @@
+{
+  "name": "ユニフォーム｜ユニフォームの在庫・背番号・貸し出し",
+  "short_name": "ユニフォーム",
+  "description": "品目：ユニフォーム（1st・2nd）、練習着、ビブス、ジャージ、ボール・用具など。品目ごとに番号つき（背番号）かサイズだけか。在庫：番号・サイズ・状態（よい／汚れ／破れ／なくした）・メモ。サイズ表：S〜3XL・130〜160など自由に。部員",
+  "id": "/uniform/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#e11d48",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
